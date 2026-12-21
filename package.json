@@ -28,7 +28,7 @@
     "@rollup/plugin-terser": "0.4.4",
     "@rollup/plugin-typescript": "12.4.0",
     "eslint": "9.39.5",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "prettier": "3.10.3",
     "rollup": "4.71.1",
     "rollup-plugin-copy": "3.5.0",
